@@ -38,13 +38,13 @@ Grawaves dibangun dengan *stack* teknologi modern yang dioptimalkan untuk perfor
 | **Hosting/Deployment** | **Vercel** | Platform untuk *deployment* yang cepat dan efisien. |
 | **Frontend/UI** | `React (dengan Next.js)`, `HTML5`, `CSS3` | Membangun antarmuka web interaktif. |
 | **Machine Learning** | **TensorFlow.js** | Model AI yang mengklasifikasikan gambar sinyal. |
-| **Backend (Jika Ada)** | **Python** | Menangani logika server untuk prediksi, jika ML tidak *client-side*. |
+| **Backend** | **Python** | Menangani logika server untuk prediksi, jika ML tidak *client-side*. |
 
 ---
 
 ## ⚙️ Cara Mengakses dan Menjalankan
 
-### 🌐 Akses Web Langsung (Direkomendasikan)
+### 🌐 Akses Web Langsung 
 Anda dapat langsung menggunakan Grawaves (termasuk fitur prediksi) melalui URL resmi *deployment*:
 **(https://grawaves.vercel.app)**
 
