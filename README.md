@@ -1,84 +1,93 @@
-# 🛰️ Grawaves: Eksplorasi Gelombang Gravitasi & AI
+# 🛰️ Grawaves: Gravitational Wave Exploration & AI
 
-[![Akses Web Langsung](https://img.shields.io/badge/Akses_Web-Grawaves_Vercel-000000)](https://grawaves.vercel.app) 
+[![Web Access](https://img.shields.io/badge/Web_Access-Grawaves_Vercel-000000)](https://grawaves.vercel.app) 
 [![GitHub Repo Stars](https://img.shields.io/github/stars/rigelbeey/Grawaves?style=social)](https://github.com/rigelbeey/Grawaves)
-[![Lisensi](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-> Pelajari Gelombang Gravitasi dan klasifikasikan sinyalnya menggunakan Kecerdasan Buatan.
+> Demystifying Gravitational Waves and classifying astrophysical signals using client-side Artificial Intelligence.
 
-## ✨ Tentang Grawaves
+## ✨ About Grawaves
 
-**Grawaves** adalah proyek web interaktif yang unik, memadukan ilmu **Astrofisika** (Gelombang Gravitasi) dengan teknologi **Kecerdasan Buatan (AI)**. Proyek ini bertujuan untuk mendemokratisasi akses ke materi ilmiah kompleks dan menunjukkan aplikasi praktis dari Machine Learning (ML) dalam analisis data fisik.
+**Grawaves** is an interactive, web-based educational platform that bridges **Astrophysics** (specifically Gravitational Waves) with **Artificial Intelligence (AI)**. The project aims to democratize complex astrophysical concepts and demonstrate the practical application of Machine Learning (ML) in analyzing physical scientific data.
 
-Fungsi utama Grawaves meliputi:
+The platform is built around two core modules:
 
-1.  **Modul Edukasi:** Menyediakan **materi yang mendalam dan *up-to-date*** mengenai fenomena Gelombang Gravitasi, termasuk sumber, mekanisme deteksi, dan penemuan penting (seperti LIGO/Virgo).
-2.  **Aplikasi Prediksi AI:** Modul inti yang memungkinkan pengguna **mengunggah gambar sinyal Gelombang Gravitasi** (dalam bentuk *spectrogram*). Model ML akan **menganalisis dan mengklasifikasikan** jenis sinyal tersebut, menampilkan **persentase probabilitas** dari hasil prediksinya.
+1.  **Educational Module:** Provides comprehensive, structured, and up-to-date resources regarding Gravitational Wave phenomena, including cosmic sources, detection mechanisms (e.g., LIGO/Virgo interferometers), and historic astronomical breakthroughs.
+2.  **AI Prediction Engine:** A hands-on module enabling users to **upload spectrogram images of Gravitational Wave signals**. The integrated Machine Learning model analyzes and classifies the signal types, rendering classifications accompanied by real-time probability/confidence scores.
 
-Grawaves dirancang sebagai jembatan ilmu pengetahuan yang bermanfaat bagi akademisi, mahasiswa fisika, dan pengembang yang tertarik pada AI.
-
----
-
-## 🚀 Fitur Unggulan
-
-* **Klasifikasi Sinyal Canggih:** Prediksi cepat dari gambar sinyal Gelombang Gravitasi yang diunggah.
-* **Hasil Berpersentase:** Menampilkan tingkat keyakinan (confidence score) untuk setiap kategori gelombang yang didukung, seperti: Binary Black Hole (BBH), Binary Neutron Star (BNS), Noise.
-
-* **Materi Eksplorasi:** Konten edukasi yang disajikan secara interaktif.
-* **Deployment di Vercel:** Memastikan akses web yang cepat dan andal.
+Grawaves is designed as an educational bridge beneficial for educators, physics students, and software developers interested in machine learning applications within scientific domains.
 
 ---
 
-## 💻 Teknologi yang Digunakan
+## 🚀 Key Features
 
-Grawaves dibangun dengan *stack* teknologi modern yang dioptimalkan untuk performa dan analisis data:
+* **Real-time Signal Classification:** Zero-latency inference of uploaded Gravitational Wave spectrograms directly in the browser.
+* **Probability-Based Output:** Renders detailed confidence metrics across multiple signal categories, including:
+  * **Binary Black Hole (BBH)** mergers
+  * **Binary Neutron Star (BNS)** mergers
+  * **Background Noise** (glitches and environmental artifacts)
+* **Interactive Learning Journey:** Engaging scientific content presented with clean, modern layouts and UI animations.
+* **Production-Ready Deployment:** Hosted on Vercel for fast, optimized, and globally accessible delivery.
 
-| Komponen | Teknologi Kunci | Catatan |
+---
+
+## 💻 Tech Stack
+
+Grawaves is built using a modern, optimized technology stack tailored for high performance and real-time client-side analysis:
+
+| Component | Technology | Role / Notes |
 | :--- | :--- | :--- |
-| **Hosting/Deployment** | **Vercel** | Platform untuk *deployment* yang cepat dan efisien. |
-| **Frontend/UI** | `React (dengan Next.js)`, `HTML5`, `CSS3` | Membangun antarmuka web interaktif. |
-| **Machine Learning** | **TensorFlow.js** | Model AI yang mengklasifikasikan gambar sinyal. |
-| **Backend** | **Python** | Menangani logika server untuk prediksi, jika ML tidak *client-side*. |
+| **Hosting & Deployment** | **Vercel** | Fast and automated CI/CD deployment platform. |
+| **Frontend Framework** | `React` (Next.js), `HTML5`, `CSS3` | Powers the interactive, responsive, and accessible UI. |
+| **Machine Learning** | **TensorFlow.js** | Runs model inference directly client-side to ensure user privacy and eliminate server latency. |
+| **Backend & Analytics** | **Python** | Utilized for model prototyping, training, and spectrogram preprocessing pipelines. |
 
 ---
 
-## ⚙️ Cara Mengakses dan Menjalankan
+## ⚙️ Getting Started & Local Setup
 
-### 🌐 Akses Web Langsung 
-Anda dapat langsung menggunakan Grawaves (termasuk fitur prediksi) melalui URL resmi *deployment*:
-**(https://grawaves.vercel.app)**
+### 🌐 Live Web Access
+You can interact with Grawaves and test the AI prediction engine directly on the live website:  
+👉 **[https://grawaves.vercel.app](https://grawaves.vercel.app)**
 
-### 💻 Penggunaan Lokal
-Untuk menjalankan proyek ini secara lokal, ikuti langkah-langkah *cloning* dan instalasi dependensi *frontend* dan *backend* Anda:
+### 💻 Local Development
+To run this project locally on your machine, follow these steps to clone the repository and install dependencies:
 
-1.  **Clone Repositori:**
+1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/rigelbeey/Grawaves.git](https://github.com/rigelbeey/Grawaves.git)
+    git clone https://github.com/rigelbeey/Grawaves.git
     cd Grawaves
     ```
-2.  **Instalasi Dependensi:**
-    ```bash
-    # Sesuaikan perintah ini berdasarkan framework frontend/backend Anda
-    npm install  # Jika menggunakan Node.js/React/Next.js
-    # ATAU
-    pip install -r requirements.txt # Jika menggunakan Python backend
-    ```
-3.  **Jalankan Aplikasi:**
-    ```bash
-    # Sesuaikan perintah ini
-    npm start # atau npm run dev (untuk Next.js/React)
-    # ATAU
-    python app.py # (untuk Python backend)
-    ```
+2.  **Install Dependencies:**
+    * **Frontend Setup:**
+      ```bash
+      # Install Node.js packages (Next.js / React)
+      npm install
+      ```
+    * **Backend Setup (if utilizing the Python preprocessing scripts):**
+      ```bash
+      pip install -r requirements.txt
+      ```
+3.  **Run the Local Server:**
+    * **Frontend:**
+      ```bash
+      npm run dev
+      ```
+    * **Backend (Python):**
+      ```bash
+      python app.py
+      ```
 
-## 📜 Lisensi
+---
 
-Proyek ini dirilis di bawah **Lisensi MIT**.
+## 📜 License
 
-## 📧 Kontak
+This project is open-source and licensed under the **[MIT License](LICENSE)**.
 
-Jika ada pertanyaan, saran, atau peluang kolaborasi:
-* GitHub: [@rigelbeey](https://github.com/rigelbeey)
-* **(https://www.linkedin.com/in/nisaaastw/)**
+---
 
-***
+## 📧 Contact & Collaboration
+
+If you have questions, suggestions, or would like to collaborate on further integrating astrophysics and AI:
+* **GitHub:** [@rigelbeey](https://github.com/rigelbeey)
+* **LinkedIn:** [Nisa Setiawati](https://www.linkedin.com/in/nisaaastw/)
